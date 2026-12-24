@@ -2,7 +2,9 @@
 Kitap ekleme, güncelleme, silme ve listeleme. Kayıtlar SQLite'ta tutulur.
 
 ## Çalıştırma
-`cmake -B build && cmake --build build && ./build/kutuphane`
+```
+cmake -G "MinGW Makefiles" -B build && cmake --build build && .\build\kutuphane.exe
+```
 
 ## İşlevsellik testi
 | Test | Beklenen | Sonuç |
