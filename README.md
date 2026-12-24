@@ -4,7 +4,7 @@ Kitap ekleme, güncelleme, silme ve listeleme. Kayıtlar SQLite'ta tutulur.
 ## Çalıştırma
 `cmake -B build && cmake --build build && ./build/kutuphane`
 
-## İşlevsellik testi (deneyip doldurun)
+## İşlevsellik testi
 | Test | Beklenen | Sonuç |
 |---|---|---|
 | Boş alanla Ekle | Uyarı çıkar | Başarılı |
@@ -14,7 +14,7 @@ Kitap ekleme, güncelleme, silme ve listeleme. Kayıtlar SQLite'ta tutulur.
 | Kapatıp aç | Kayıtlar durur | Başarılı |
 
 ## Ekran görüntüleri
-ekran/ klasörüne ekleyin.
+![C++ arayüzü](ekran/cpp.png)
 
 ## Ekip üyeleri
 - Alper Emre Cesur
